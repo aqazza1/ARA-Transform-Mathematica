@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the original ARA transform paper."
+title: "ARA Transform Package for Mathematica"
+authors:
+  - family-names: Qazza
+    given-names: Ahmad
+    affiliation: "Department of Mathematics, Faculty of Science, Zarqa University, Jordan"
+license: MIT
+references:
+  - type: article
+    title: "A New Integral Transform: ARA Transform and Its Properties and Applications"
+    authors:
+      - family-names: Saadeh
+        given-names: Rania
+      - family-names: Qazza
+        given-names: Ahmad
+      - family-names: Burqan
+        given-names: Aliaa
+    journal: Symmetry
+    volume: 12
+    issue: 6
+    start: 925
+    year: 2020
+    doi: 10.3390/sym12060925
